@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://losinformatikos.pl/sitemap.xml
